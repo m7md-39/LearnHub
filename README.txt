@@ -1,13 +1,13 @@
 LearnHub - Student Learning Hub (Grade 3 Project B)
-Student: [YOUR NAME]
+Student: Mohamed Said
 
 HOW TO RUN (XAMPP)
-1. Copy the project folder, named G3_Project_[YOUR NAME] (no spaces, e.g. G3_Project_Ahmed), into C:\xampp\htdocs\
+1. Copy the project folder, named G3_Project_Mohamed_Said, into C:\xampp\htdocs\
 2. Open XAMPP Control Panel and start Apache and MySQL.
 3. Open http://localhost/phpmyadmin, click Import, choose database.sql, then click Import/Go.
    (This creates the database learnhub_db with sample data.)
-4. Public site:  http://localhost/G3_Project_[YOUR NAME]/index.php
-5. Admin (Teacher's Desk):  http://localhost/G3_Project_[YOUR NAME]/admin/index.php
+4. Public site:  http://localhost/G3_Project_Mohamed_Said/index.php
+5. Admin (Teacher's Desk):  http://localhost/G3_Project_Mohamed_Said/admin/index.php
 
 WARNING: The admin section has NO login. It is for LOCAL USE ONLY.
 Never put this project on the internet.
